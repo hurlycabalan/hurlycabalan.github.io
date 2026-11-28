@@ -2,7 +2,7 @@
 
 Live portfolio site: https://hurlycabalan.github.io/
 
-I am a cybersecurity professional in Qatar transitioning into a SOC Analyst role. This portfolio shows how I investigate alerts: triage, KQL investigation, true/false-positive decision, MITRE ATT&CK mapping, mitigation, and lessons learned.
+I am an SC-200-certified career-transition candidate in Qatar, developing SOC analyst skills. This portfolio shows how I investigate alerts: triage, KQL investigation, true/false-positive decision, MITRE ATT&CK mapping, mitigation, and lessons learned.
 
 ## Certifications
 - Microsoft Certified: Security Operations Analyst Associate (SC-200)
@@ -11,7 +11,7 @@ I am a cybersecurity professional in Qatar transitioning into a SOC Analyst role
 - Wazuh Challenge: 300/300, ranked 26 of 246 globally
 
 ## Investigation write-ups
-Full SOC investigation scenarios (SC and TL series), KQL drills, and templates:
+Screenshot-backed lab investigations and conceptual scenarios (SC and TL series), KQL drills, and templates:
 https://github.com/hurlycabalan/Soc-Investigation
 
 ## Tools and skills
